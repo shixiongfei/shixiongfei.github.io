@@ -22,3 +22,4 @@ pnpm-debug.log*
 
 # use pnpm
 package-lock.json
+.workbuddy
